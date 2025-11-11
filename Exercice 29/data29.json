@@ -1,0 +1,9 @@
+{
+    "name":"Yahya",
+    "age":21,
+    "city":"Djibouti",
+    "order": [
+        {"product": "Iphone", "quantity": "3", "id":2},
+        {"product": "Iphone", "quantity": "3", "id":2}
+    ]
+}
